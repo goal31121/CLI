@@ -5,6 +5,7 @@ import { del } from "./delete/mod.ts";
 import { get } from "./get/mod.ts";
 import { list } from "./list/mod.ts";
 import { update } from "./update/mod.ts";
+import { datasetVersion } from "./versions/mod.ts";
 
 export const defaultFields = [
   "id",
@@ -24,6 +25,7 @@ const subCommands: ReturnType<typeof command>[] = [
   list,
   del,
   update,
+  datasetVersion,
 ];
 
 export const dataset = command("dataset", {
